@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="Claritize Ltd Logo">
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#0E2235"/>
+  <path d="M22 11L24.7 19.3L33 22L24.7 24.7L22 33L19.3 24.7L11 22L19.3 19.3L22 11Z" fill="#0D7C7B"/>
+  <circle cx="31" cy="14" r="2.2" fill="#C89B54"/>
+  <text x="52" y="27" font-family="Manrope, Inter, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.03em" fill="#0E2235">CLARITIZE</text>
+  <text x="53" y="40" font-family="Inter, sans-serif" font-weight="600" font-size="8.5" letter-spacing="0.16em" fill="#0D7C7B">CLEANING &amp; MAINTENANCE</text>
+</svg>
